@@ -2,9 +2,9 @@
 
 namespace MiniCache
 {
-    template <typename K,typename V >
-    class CachePolicy
-    {
+template <typename K,typename V >
+class CachePolicy
+{
     
     public:
         
@@ -16,7 +16,7 @@ namespace MiniCache
         // 如果缓存中能找到key，则直接返回value
         virtual V get(K key) = 0;
 
-    };
+};
     
     
     
